@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="660" viewBox="0 0 1080 660">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="90" y="34" font-family="sans-serif" font-size="19" font-weight="bold">SPCX: pullbacks after two +2% opening target touches</text>
+<text x="90" y="54" font-family="sans-serif" font-size="12" fill="#475569">Session ranges and closes, normalized to the evening quote skipped after two +2% opening target touches</text>
+<line x1="90" y1="555.4" x2="750" y2="555.4" stroke="#e2e8f0"/>
+<text x="78" y="559.4" text-anchor="end" font-family="sans-serif" font-size="11" fill="#334155">-15%</text>
+<line x1="90" y1="482.1" x2="750" y2="482.1" stroke="#e2e8f0"/>
+<text x="78" y="486.1" text-anchor="end" font-family="sans-serif" font-size="11" fill="#334155">-10%</text>
+<line x1="90" y1="408.9" x2="750" y2="408.9" stroke="#e2e8f0"/>
+<text x="78" y="412.9" text-anchor="end" font-family="sans-serif" font-size="11" fill="#334155">-5%</text>
+<line x1="90" y1="335.6" x2="750" y2="335.6" stroke="#64748b"/>
+<text x="78" y="339.6" text-anchor="end" font-family="sans-serif" font-size="11" fill="#334155">0%</text>
+<line x1="90" y1="262.4" x2="750" y2="262.4" stroke="#e2e8f0"/>
+<text x="78" y="266.4" text-anchor="end" font-family="sans-serif" font-size="11" fill="#334155">5%</text>
+<line x1="90" y1="189.2" x2="750" y2="189.2" stroke="#e2e8f0"/>
+<text x="78" y="193.2" text-anchor="end" font-family="sans-serif" font-size="11" fill="#334155">10%</text>
+<line x1="90" y1="115.9" x2="750" y2="115.9" stroke="#e2e8f0"/>
+<text x="78" y="119.9" text-anchor="end" font-family="sans-serif" font-size="11" fill="#334155">15%</text>
+<line x1="156.0" y1="72" x2="156.0" y2="570" stroke="#f1f5f9"/>
+<text x="156.0" y="592" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Session +1</text>
+<line x1="288.0" y1="72" x2="288.0" y2="570" stroke="#f1f5f9"/>
+<text x="288.0" y="592" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Session +2</text>
+<line x1="420.0" y1="72" x2="420.0" y2="570" stroke="#f1f5f9"/>
+<text x="420.0" y="592" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Session +3</text>
+<line x1="552.0" y1="72" x2="552.0" y2="570" stroke="#f1f5f9"/>
+<text x="552.0" y="592" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Session +4</text>
+<line x1="684.0" y1="72" x2="684.0" y2="570" stroke="#f1f5f9"/>
+<text x="684.0" y="592" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Session +5</text>
+<text x="22" y="321.0" transform="rotate(-90 22 321.0)" font-family="sans-serif" font-size="12" fill="#334155">Return vs. skipped evening quote</text>
+<line x1="156.0" y1="220.1" x2="156.0" y2="323.6" stroke="#2463eb" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="212.2" x2="288.0" y2="318.6" stroke="#2463eb" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="99.5" x2="420.0" y2="280.4" stroke="#2463eb" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="152.8" x2="552.0" y2="212.8" stroke="#2463eb" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="170.3" x2="684.0" y2="267.0" stroke="#2463eb" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,226.4 288.0,287.2 420.0,138.1 552.0,196.0 684.0,216.8" fill="none" stroke="#2463eb" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="226.4" r="3.2" fill="#2463eb"/>
+<circle cx="288.0" cy="287.2" r="3.2" fill="#2463eb"/>
+<circle cx="420.0" cy="138.1" r="3.2" fill="#2463eb"/>
+<circle cx="552.0" cy="196.0" r="3.2" fill="#2463eb"/>
+<circle cx="684.0" cy="216.8" r="3.2" fill="#2463eb"/>
+<path d="M 156.0 293.5 l 6 -10 l 6 10 z" fill="#2463eb" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="261.1" x2="156.0" y2="364.2" stroke="#dc2626" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="151.8" x2="288.0" y2="327.1" stroke="#dc2626" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="203.5" x2="420.0" y2="261.6" stroke="#dc2626" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="220.5" x2="552.0" y2="314.2" stroke="#dc2626" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="159.3" x2="684.0" y2="270.9" stroke="#dc2626" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,333.7 288.0,189.3 420.0,245.4 552.0,265.6 684.0,196.6" fill="none" stroke="#dc2626" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="333.7" r="3.2" fill="#dc2626"/>
+<circle cx="288.0" cy="189.3" r="3.2" fill="#dc2626"/>
+<circle cx="420.0" cy="245.4" r="3.2" fill="#dc2626"/>
+<circle cx="552.0" cy="265.6" r="3.2" fill="#dc2626"/>
+<circle cx="684.0" cy="196.6" r="3.2" fill="#dc2626"/>
+<path d="M 156.0 328.3 l 6 -10 l 6 10 z" fill="#dc2626" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="130.8" x2="156.0" y2="308.4" stroke="#059669" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="183.1" x2="288.0" y2="242.0" stroke="#059669" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="200.4" x2="420.0" y2="295.3" stroke="#059669" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="138.4" x2="552.0" y2="251.4" stroke="#059669" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="174.5" x2="684.0" y2="251.9" stroke="#059669" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,168.7 288.0,225.6 420.0,246.0 552.0,176.2 684.0,207.8" fill="none" stroke="#059669" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="168.7" r="3.2" fill="#059669"/>
+<circle cx="288.0" cy="225.6" r="3.2" fill="#059669"/>
+<circle cx="420.0" cy="246.0" r="3.2" fill="#059669"/>
+<circle cx="552.0" cy="176.2" r="3.2" fill="#059669"/>
+<circle cx="684.0" cy="207.8" r="3.2" fill="#059669"/>
+<path d="M 420.0 243.7 l 6 -10 l 6 10 z" fill="#059669" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="366.1" x2="156.0" y2="418.3" stroke="#9333ea" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="381.4" x2="288.0" y2="465.5" stroke="#9333ea" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="326.4" x2="420.0" y2="426.6" stroke="#9333ea" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="358.5" x2="552.0" y2="427.1" stroke="#9333ea" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="381.5" x2="684.0" y2="463.1" stroke="#9333ea" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,403.7 288.0,421.9 420.0,359.9 552.0,388.0 684.0,436.5" fill="none" stroke="#9333ea" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="403.7" r="3.2" fill="#9333ea"/>
+<circle cx="288.0" cy="421.9" r="3.2" fill="#9333ea"/>
+<circle cx="420.0" cy="359.9" r="3.2" fill="#9333ea"/>
+<circle cx="552.0" cy="388.0" r="3.2" fill="#9333ea"/>
+<circle cx="684.0" cy="436.5" r="3.2" fill="#9333ea"/>
+<path d="M 288.0 419.8 l 6 -10 l 6 10 z" fill="#9333ea" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="316.4" x2="156.0" y2="379.6" stroke="#d97706" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="302.1" x2="288.0" y2="363.1" stroke="#d97706" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="328.7" x2="420.0" y2="371.8" stroke="#d97706" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="329.8" x2="552.0" y2="388.4" stroke="#d97706" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="375.2" x2="684.0" y2="405.3" stroke="#d97706" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,354.8 288.0,361.1 420.0,331.6 552.0,383.9 684.0,386.2" fill="none" stroke="#d97706" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="354.8" r="3.2" fill="#d97706"/>
+<circle cx="288.0" cy="361.1" r="3.2" fill="#d97706"/>
+<circle cx="420.0" cy="331.6" r="3.2" fill="#d97706"/>
+<circle cx="552.0" cy="383.9" r="3.2" fill="#d97706"/>
+<circle cx="684.0" cy="386.2" r="3.2" fill="#d97706"/>
+<line x1="156.0" y1="270.3" x2="156.0" y2="315.5" stroke="#0891b2" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="305.9" x2="288.0" y2="357.3" stroke="#0891b2" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="339.7" x2="420.0" y2="406.3" stroke="#0891b2" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="351.4" x2="552.0" y2="402.2" stroke="#0891b2" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="342.3" x2="684.0" y2="396.4" stroke="#0891b2" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,310.4 288.0,340.0 420.0,403.0 552.0,384.2 684.0,371.3" fill="none" stroke="#0891b2" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="310.4" r="3.2" fill="#0891b2"/>
+<circle cx="288.0" cy="340.0" r="3.2" fill="#0891b2"/>
+<circle cx="420.0" cy="403.0" r="3.2" fill="#0891b2"/>
+<circle cx="552.0" cy="384.2" r="3.2" fill="#0891b2"/>
+<circle cx="684.0" cy="371.3" r="3.2" fill="#0891b2"/>
+<path d="M 420.0 374.8 l 6 -10 l 6 10 z" fill="#0891b2" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="334.7" x2="156.0" y2="385.1" stroke="#be185d" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="367.9" x2="288.0" y2="433.1" stroke="#be185d" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="379.4" x2="420.0" y2="429.1" stroke="#be185d" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="370.4" x2="552.0" y2="423.5" stroke="#be185d" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="416.8" x2="684.0" y2="465.5" stroke="#be185d" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,368.2 288.0,429.9 420.0,411.5 552.0,398.8 684.0,462.7" fill="none" stroke="#be185d" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="368.2" r="3.2" fill="#be185d"/>
+<circle cx="288.0" cy="429.9" r="3.2" fill="#be185d"/>
+<circle cx="420.0" cy="411.5" r="3.2" fill="#be185d"/>
+<circle cx="552.0" cy="398.8" r="3.2" fill="#be185d"/>
+<circle cx="684.0" cy="462.7" r="3.2" fill="#be185d"/>
+<path d="M 288.0 402.2 l 6 -10 l 6 10 z" fill="#be185d" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="360.1" x2="156.0" y2="410.8" stroke="#4d7c0f" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="410.7" x2="288.0" y2="451.1" stroke="#4d7c0f" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="475.7" x2="420.0" y2="551.3" stroke="#4d7c0f" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="490.7" x2="552.0" y2="533.7" stroke="#4d7c0f" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="459.7" x2="684.0" y2="496.2" stroke="#4d7c0f" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,407.9 288.0,442.0 420.0,480.8 552.0,506.4 684.0,485.8" fill="none" stroke="#4d7c0f" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="407.9" r="3.2" fill="#4d7c0f"/>
+<circle cx="288.0" cy="442.0" r="3.2" fill="#4d7c0f"/>
+<circle cx="420.0" cy="480.8" r="3.2" fill="#4d7c0f"/>
+<circle cx="552.0" cy="506.4" r="3.2" fill="#4d7c0f"/>
+<circle cx="684.0" cy="485.8" r="3.2" fill="#4d7c0f"/>
+<path d="M 156.0 377.9 l 6 -10 l 6 10 z" fill="#4d7c0f" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="294.0" x2="156.0" y2="370.2" stroke="#475569" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="278.7" x2="288.0" y2="347.2" stroke="#475569" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="256.4" x2="420.0" y2="356.6" stroke="#475569" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="303.7" x2="552.0" y2="360.9" stroke="#475569" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="320.8" x2="684.0" y2="366.1" stroke="#475569" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,309.6 288.0,334.4 420.0,329.4 552.0,333.7 684.0,348.4" fill="none" stroke="#475569" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="309.6" r="3.2" fill="#475569"/>
+<circle cx="288.0" cy="334.4" r="3.2" fill="#475569"/>
+<circle cx="420.0" cy="329.4" r="3.2" fill="#475569"/>
+<circle cx="552.0" cy="333.7" r="3.2" fill="#475569"/>
+<circle cx="684.0" cy="348.4" r="3.2" fill="#475569"/>
+<path d="M 156.0 334.4 l 6 -10 l 6 10 z" fill="#475569" stroke="#0f172a" stroke-width="0.5"/>
+<line x1="156.0" y1="325.7" x2="156.0" y2="382.0" stroke="#ea580c" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="288.0" y1="342.5" x2="288.0" y2="387.2" stroke="#ea580c" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="420.0" y1="320.6" x2="420.0" y2="371.2" stroke="#ea580c" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="552.0" y1="272.9" x2="552.0" y2="327.2" stroke="#ea580c" stroke-opacity="0.28" stroke-width="6"/>
+<line x1="684.0" y1="266.9" x2="684.0" y2="386.5" stroke="#ea580c" stroke-opacity="0.28" stroke-width="6"/>
+<polyline points="156.0,355.2 288.0,369.8 420.0,325.9 552.0,303.4 684.0,354.8" fill="none" stroke="#ea580c" stroke-opacity="0.72" stroke-width="2"/>
+<circle cx="156.0" cy="355.2" r="3.2" fill="#ea580c"/>
+<circle cx="288.0" cy="369.8" r="3.2" fill="#ea580c"/>
+<circle cx="420.0" cy="325.9" r="3.2" fill="#ea580c"/>
+<circle cx="552.0" cy="303.4" r="3.2" fill="#ea580c"/>
+<circle cx="684.0" cy="354.8" r="3.2" fill="#ea580c"/>
+<path d="M 156.0 344.2 l 6 -10 l 6 10 z" fill="#ea580c" stroke="#0f172a" stroke-width="0.5"/>
+<text x="90" y="634" font-family="sans-serif" font-size="11" fill="#475569">Vertical bars: session low–high; dots and lines: session close; triangles: first existing H20 signal.</text>
+<text x="778" y="80" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Two-win windows</text>
+<line x1="778" y1="98" x2="796" y2="98" stroke="#2463eb" stroke-width="3"/>
+<text x="802" y="102" font-family="sans-serif" font-size="10" fill="#334155">2026-08-05 / 2026-08-06</text>
+<line x1="778" y1="118" x2="796" y2="118" stroke="#dc2626" stroke-width="3"/>
+<text x="802" y="122" font-family="sans-serif" font-size="10" fill="#334155">2026-08-06 / 2026-08-07</text>
+<line x1="778" y1="138" x2="796" y2="138" stroke="#059669" stroke-width="3"/>
+<text x="802" y="142" font-family="sans-serif" font-size="10" fill="#334155">2026-08-07 / 2026-08-10</text>
+<line x1="778" y1="158" x2="796" y2="158" stroke="#9333ea" stroke-width="3"/>
+<text x="802" y="162" font-family="sans-serif" font-size="10" fill="#334155">2026-08-10 / 2026-08-11</text>
+<line x1="778" y1="178" x2="796" y2="178" stroke="#d97706" stroke-width="3"/>
+<text x="802" y="182" font-family="sans-serif" font-size="10" fill="#334155">2026-09-15 / 2026-09-16</text>
+<line x1="778" y1="198" x2="796" y2="198" stroke="#0891b2" stroke-width="3"/>
+<text x="802" y="202" font-family="sans-serif" font-size="10" fill="#334155">2026-10-01 / 2026-10-02</text>
+<line x1="778" y1="218" x2="796" y2="218" stroke="#be185d" stroke-width="3"/>
+<text x="802" y="222" font-family="sans-serif" font-size="10" fill="#334155">2026-10-02 / 2026-10-05</text>
+<line x1="778" y1="238" x2="796" y2="238" stroke="#4d7c0f" stroke-width="3"/>
+<text x="802" y="242" font-family="sans-serif" font-size="10" fill="#334155">2026-10-08 / 2026-10-09</text>
+<line x1="778" y1="258" x2="796" y2="258" stroke="#475569" stroke-width="3"/>
+<text x="802" y="262" font-family="sans-serif" font-size="10" fill="#334155">2026-11-05 / 2026-11-06</text>
+<line x1="778" y1="278" x2="796" y2="278" stroke="#ea580c" stroke-width="3"/>
+<text x="802" y="282" font-family="sans-serif" font-size="10" fill="#334155">2026-11-10 / 2026-11-11</text>
+</svg>

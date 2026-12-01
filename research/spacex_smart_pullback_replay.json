@@ -1,0 +1,867 @@
+{
+  "confidence_sized_candidate": {
+    "closed_position_details": [
+      {
+        "average_entry": 133.03175,
+        "entry_date": "2026-08-10",
+        "exit_date": "2026-08-13",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C001",
+        "realized_pnl_usd": 2595.95,
+        "return_pct_on_gross_buys": 6.66,
+        "shares_bought": 293,
+        "shares_sold": 293
+      },
+      {
+        "average_entry": 138.73848,
+        "entry_date": "2026-08-14",
+        "exit_date": "2026-08-17",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C002",
+        "realized_pnl_usd": 1470.63,
+        "return_pct_on_gross_buys": 4.206,
+        "shares_bought": 252,
+        "shares_sold": 252
+      },
+      {
+        "average_entry": 135.37717,
+        "entry_date": "2026-08-19",
+        "exit_date": "2026-08-28",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C003",
+        "realized_pnl_usd": 3084.79,
+        "return_pct_on_gross_buys": 4.6,
+        "shares_bought": 494,
+        "shares_sold": 494
+      },
+      {
+        "average_entry": 139.0668,
+        "entry_date": "2026-09-02",
+        "exit_date": "2026-09-03",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C004",
+        "realized_pnl_usd": 1510.27,
+        "return_pct_on_gross_buys": 4.209,
+        "shares_bought": 258,
+        "shares_sold": 258
+      },
+      {
+        "average_entry": 144.69083,
+        "entry_date": "2026-09-15",
+        "exit_date": "2026-09-17",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C005",
+        "realized_pnl_usd": 1760.86,
+        "return_pct_on_gross_buys": 5.246,
+        "shares_bought": 232,
+        "shares_sold": 232
+      },
+      {
+        "average_entry": 146.86625,
+        "entry_date": "2026-09-24",
+        "exit_date": "2026-10-02",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C006",
+        "realized_pnl_usd": 1556.78,
+        "return_pct_on_gross_buys": 4.206,
+        "shares_bought": 252,
+        "shares_sold": 252
+      },
+      {
+        "average_entry": 155.07933,
+        "entry_date": "2026-10-08",
+        "exit_date": "2026-10-21",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C007",
+        "realized_pnl_usd": 5035.7,
+        "return_pct_on_gross_buys": 4.671,
+        "shares_bought": 692,
+        "shares_sold": 692
+      }
+    ],
+    "closed_position_win_rate_pct": 100.0,
+    "closed_positions": 7,
+    "ending_equity_usd": 107827.49,
+    "entry_fills": 14,
+    "exit_fills": 14,
+    "exit_reasons": {
+      "opening_spike_5pct": 7,
+      "sideways_trim_1pct": 7
+    },
+    "factor_score_median_when_cycle_started": 0.659,
+    "factor_score_samples_used": 4,
+    "factor_tilt_enabled": true,
+    "first_session": "2026-06-15",
+    "fixed_max_deployment": false,
+    "last_session": "2026-11-30",
+    "max_mark_to_market_drawdown_pct": 16.506,
+    "net_return_pct": 7.827,
+    "open_mark_to_market_pnl_usd": -9187.48,
+    "open_position_details": [
+      {
+        "anchor": 176.4199,
+        "average_entry": 151.14041,
+        "cost_basis_usd": 105193.72,
+        "entry_date": "2026-10-22",
+        "exit_reasons_so_far": [],
+        "factor_score": 0.5005347593582887,
+        "position_id": "C008",
+        "realized_pnl_usd": 0.0,
+        "remaining_shares": 696,
+        "shares_bought": 696,
+        "shares_sold": 0,
+        "unrealized_pnl_usd": -9187.48
+      }
+    ],
+    "open_positions_at_end": 1,
+    "open_shares_at_end": 696,
+    "orders": [
+      {
+        "confidence_pct": 57.5,
+        "date": "2026-08-10",
+        "drawdown_pct": 8.405,
+        "factor_score": null,
+        "fill": 133.03175,
+        "limit_price": 133.07074724999998,
+        "notional_usd": 38978.3,
+        "position_id": "C001",
+        "qty": 293,
+        "reference_high": 144.92,
+        "side": "buy",
+        "signal_close": 132.7389,
+        "target_deployment_pct": 39.05,
+        "time": "2026-08-10T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-08-10",
+        "fill": 134.3620675,
+        "position_id": "C001",
+        "qty": 58,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-08-10T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-08-13",
+        "fill": 143.75,
+        "position_id": "C001",
+        "qty": 235,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-08-13T13:30:00.000000Z"
+      },
+      {
+        "confidence_pct": 53.4,
+        "date": "2026-08-14",
+        "drawdown_pct": 7.487,
+        "factor_score": null,
+        "fill": 138.73848125,
+        "limit_price": 138.746,
+        "notional_usd": 34962.1,
+        "position_id": "C002",
+        "qty": 252,
+        "reference_high": 149.6,
+        "side": "buy",
+        "signal_close": 138.4,
+        "target_deployment_pct": 34.13,
+        "time": "2026-08-14T13:45:00.000000Z"
+      },
+      {
+        "date": "2026-08-17",
+        "fill": 140.1258660625,
+        "position_id": "C002",
+        "qty": 50,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-08-17T13:30:00.000000Z"
+      },
+      {
+        "date": "2026-08-17",
+        "fill": 145.6754053125,
+        "position_id": "C002",
+        "qty": 202,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-08-17T13:40:00.000000Z"
+      },
+      {
+        "confidence_pct": 53.1,
+        "date": "2026-08-19",
+        "drawdown_pct": 7.403,
+        "factor_score": null,
+        "fill": 139.0517625,
+        "limit_price": 139.056775,
+        "notional_usd": 35041.04,
+        "position_id": "C003",
+        "qty": 252,
+        "reference_high": 149.8,
+        "side": "buy",
+        "signal_close": 138.71,
+        "target_deployment_pct": 33.68,
+        "time": "2026-08-19T13:55:00.000000Z"
+      },
+      {
+        "date": "2026-08-19",
+        "fill": 140.64,
+        "position_id": "C003",
+        "qty": 50,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-08-19T16:15:00.000000Z"
+      },
+      {
+        "confidence_pct": 73.1,
+        "date": "2026-08-21",
+        "drawdown_pct": 11.896,
+        "factor_score": null,
+        "fill": 132.30995,
+        "limit_price": 132.30995,
+        "notional_usd": 32019.01,
+        "position_id": "C003",
+        "qty": 242,
+        "reference_high": 149.8,
+        "side": "buy",
+        "signal_close": 131.98,
+        "target_deployment_pct": 57.76,
+        "time": "2026-08-21T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-08-28",
+        "fill": 142.14602955236487,
+        "position_id": "C003",
+        "qty": 444,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-08-28T13:40:00.000000Z"
+      },
+      {
+        "confidence_pct": 53.0,
+        "date": "2026-09-02",
+        "drawdown_pct": 7.39,
+        "factor_score": null,
+        "fill": 139.0668,
+        "limit_price": 139.07682499999999,
+        "notional_usd": 35879.23,
+        "position_id": "C004",
+        "qty": 258,
+        "reference_high": 149.8,
+        "side": "buy",
+        "signal_close": 138.73,
+        "target_deployment_pct": 33.61,
+        "time": "2026-09-02T14:00:00.000000Z"
+      },
+      {
+        "date": "2026-09-02",
+        "fill": 140.457468,
+        "position_id": "C004",
+        "qty": 51,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-09-02T14:25:00.000000Z"
+      },
+      {
+        "date": "2026-09-03",
+        "fill": 146.02014,
+        "position_id": "C004",
+        "qty": 207,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-09-03T13:40:00.000000Z"
+      },
+      {
+        "confidence_pct": 50.7,
+        "date": "2026-09-15",
+        "drawdown_pct": 6.884,
+        "factor_score": 0.678136618794197,
+        "fill": 144.69082500000002,
+        "limit_price": 144.69082500000002,
+        "notional_usd": 33568.27,
+        "position_id": "C005",
+        "qty": 232,
+        "reference_high": 155.0,
+        "side": "buy",
+        "signal_close": 144.33,
+        "target_deployment_pct": 30.96,
+        "time": "2026-09-15T16:05:00.000000Z"
+      },
+      {
+        "date": "2026-09-16",
+        "fill": 146.13773325000003,
+        "position_id": "C005",
+        "qty": 46,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-09-16T13:30:00.000000Z"
+      },
+      {
+        "date": "2026-09-17",
+        "fill": 153.8,
+        "position_id": "C005",
+        "qty": 186,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-09-17T13:30:00.000000Z"
+      },
+      {
+        "confidence_pct": 52.9,
+        "date": "2026-09-24",
+        "drawdown_pct": 7.355,
+        "factor_score": 0.6525874125874126,
+        "fill": 146.86624999999998,
+        "limit_price": 146.86624999999998,
+        "notional_usd": 37010.29,
+        "position_id": "C006",
+        "qty": 252,
+        "reference_high": 158.13,
+        "side": "buy",
+        "signal_close": 146.5,
+        "target_deployment_pct": 33.64,
+        "time": "2026-09-24T13:50:00.000000Z"
+      },
+      {
+        "date": "2026-09-24",
+        "fill": 148.33491249999997,
+        "position_id": "C006",
+        "qty": 50,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-09-24T15:50:00.000000Z"
+      },
+      {
+        "date": "2026-10-02",
+        "fill": 154.20956249999998,
+        "position_id": "C006",
+        "qty": 202,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-10-02T13:45:00.000000Z"
+      },
+      {
+        "confidence_pct": 50.2,
+        "date": "2026-10-08",
+        "drawdown_pct": 6.762,
+        "factor_score": 0.666060606060606,
+        "fill": 164.901225,
+        "limit_price": 164.901225,
+        "notional_usd": 33804.75,
+        "position_id": "C007",
+        "qty": 205,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 164.49,
+        "target_deployment_pct": 30.26,
+        "time": "2026-10-08T14:55:00.000000Z"
+      },
+      {
+        "confidence_pct": 57.5,
+        "date": "2026-10-12",
+        "drawdown_pct": 8.403,
+        "factor_score": 0.666060606060606,
+        "fill": 161.9989875,
+        "limit_price": 161.9989875,
+        "notional_usd": 10529.93,
+        "position_id": "C007",
+        "qty": 65,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 161.595,
+        "target_deployment_pct": 39.7,
+        "time": "2026-10-12T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-10-12",
+        "fill": 165.8445635763889,
+        "position_id": "C007",
+        "qty": 54,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-10-12T13:55:00.000000Z"
+      },
+      {
+        "confidence_pct": 79.7,
+        "date": "2026-10-14",
+        "drawdown_pct": 13.371,
+        "factor_score": 0.666060606060606,
+        "fill": 153.192025,
+        "limit_price": 153.212075,
+        "notional_usd": 40289.5,
+        "position_id": "C007",
+        "qty": 263,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 152.83,
+        "target_deployment_pct": 67.77,
+        "time": "2026-10-14T13:35:00.000000Z"
+      },
+      {
+        "confidence_pct": 98.4,
+        "date": "2026-10-16",
+        "drawdown_pct": 17.557,
+        "factor_score": 0.666060606060606,
+        "fill": 145.80730925,
+        "limit_price": 145.80861249999998,
+        "notional_usd": 23183.36,
+        "position_id": "C007",
+        "qty": 159,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 145.445,
+        "target_deployment_pct": 88.47,
+        "time": "2026-10-16T13:50:00.000000Z"
+      },
+      {
+        "date": "2026-10-21",
+        "fill": 162.8332972500588,
+        "position_id": "C007",
+        "qty": 638,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-10-21T13:45:00.000000Z"
+      },
+      {
+        "confidence_pct": 80.1,
+        "date": "2026-10-22",
+        "drawdown_pct": 13.462,
+        "factor_score": 0.5005347593582887,
+        "fill": 153.031625,
+        "limit_price": 153.051675,
+        "notional_usd": 77280.97,
+        "position_id": "C008",
+        "qty": 505,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 152.67,
+        "target_deployment_pct": 66.16,
+        "time": "2026-10-22T13:50:00.000000Z"
+      },
+      {
+        "confidence_pct": 96.3,
+        "date": "2026-10-26",
+        "drawdown_pct": 17.073,
+        "factor_score": 0.5005347593582887,
+        "fill": 146.66294299999998,
+        "limit_price": 146.66575,
+        "notional_usd": 22732.76,
+        "position_id": "C008",
+        "qty": 155,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 146.3,
+        "target_deployment_pct": 85.51,
+        "time": "2026-10-26T13:45:00.000000Z"
+      },
+      {
+        "confidence_pct": 100.0,
+        "date": "2026-10-28",
+        "drawdown_pct": 18.643,
+        "factor_score": 0.5005347593582887,
+        "fill": 143.888825,
+        "limit_price": 143.888825,
+        "notional_usd": 5180.0,
+        "position_id": "C008",
+        "qty": 36,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 143.53,
+        "target_deployment_pct": 90.0,
+        "time": "2026-10-28T14:05:00.000000Z"
+      }
+    ],
+    "realized_pnl_usd": 17014.98,
+    "sessions": 117,
+    "starting_equity_usd": 100000.0,
+    "strategy_id": "smart_pullback_candidate_v2"
+  },
+  "data_source": "OpenStock market_bar: feed=sip, adjustment=split, timeframe=5Min, symbol=SPCX",
+  "execution_assumptions": {
+    "ambiguous_bar": "opening-hour 5% full exit takes priority over the 1% partial trim",
+    "cash_commission": 0,
+    "cycle_budget": "target 30% to 90% of cycle-start free cash; current cost basis is capped at 90%",
+    "entry": "next 5-minute open plus up to 25 bp; skip if above signal limit",
+    "rebuys": "wait one full session and require another 2% decline from last buy fill",
+    "sell_targets": "25 bp candle-high cushion; sell at resting limit, with 5% opening-hour exit taking priority"
+  },
+  "same_rules_always_max_90pct": {
+    "closed_position_details": [
+      {
+        "average_entry": 133.03175,
+        "entry_date": "2026-08-10",
+        "exit_date": "2026-08-13",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C001",
+        "realized_pnl_usd": 5978.17,
+        "return_pct_on_gross_buys": 6.648,
+        "shares_bought": 676,
+        "shares_sold": 676
+      },
+      {
+        "average_entry": 138.73848,
+        "entry_date": "2026-08-14",
+        "exit_date": "2026-08-17",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C002",
+        "realized_pnl_usd": 4005.38,
+        "return_pct_on_gross_buys": 4.202,
+        "shares_bought": 687,
+        "shares_sold": 687
+      },
+      {
+        "average_entry": 137.64526,
+        "entry_date": "2026-08-19",
+        "exit_date": "2026-09-03",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C003",
+        "realized_pnl_usd": 5173.88,
+        "return_pct_on_gross_buys": 4.358,
+        "shares_bought": 861,
+        "shares_sold": 861
+      },
+      {
+        "average_entry": 144.69083,
+        "entry_date": "2026-09-15",
+        "exit_date": "2026-09-17",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C004",
+        "realized_pnl_usd": 5237.05,
+        "return_pct_on_gross_buys": 5.238,
+        "shares_bought": 691,
+        "shares_sold": 691
+      },
+      {
+        "average_entry": 146.86625,
+        "entry_date": "2026-09-24",
+        "exit_date": "2026-10-02",
+        "exit_reasons": [
+          "sideways_trim_1pct",
+          "opening_spike_5pct"
+        ],
+        "position_id": "C005",
+        "realized_pnl_usd": 4194.5,
+        "return_pct_on_gross_buys": 4.2,
+        "shares_bought": 680,
+        "shares_sold": 680
+      }
+    ],
+    "closed_position_win_rate_pct": 100.0,
+    "closed_positions": 5,
+    "ending_equity_usd": 108066.34,
+    "entry_fills": 9,
+    "exit_fills": 11,
+    "exit_reasons": {
+      "opening_spike_5pct": 5,
+      "sideways_trim_1pct": 6
+    },
+    "factor_score_median_when_cycle_started": null,
+    "factor_score_samples_used": 0,
+    "factor_tilt_enabled": false,
+    "first_session": "2026-06-15",
+    "fixed_max_deployment": true,
+    "last_session": "2026-11-30",
+    "max_mark_to_market_drawdown_pct": 21.331,
+    "net_return_pct": 8.066,
+    "open_mark_to_market_pnl_usd": -16746.47,
+    "open_position_details": [
+      {
+        "anchor": 176.4199,
+        "average_entry": 162.17512,
+        "cost_basis_usd": 112063.01,
+        "entry_date": "2026-10-08",
+        "exit_reasons_so_far": [
+          "sideways_trim_1pct"
+        ],
+        "factor_score": null,
+        "position_id": "C006",
+        "realized_pnl_usd": 223.83,
+        "remaining_shares": 691,
+        "shares_bought": 827,
+        "shares_sold": 136,
+        "unrealized_pnl_usd": -16746.47
+      }
+    ],
+    "open_positions_at_end": 1,
+    "open_shares_at_end": 691,
+    "orders": [
+      {
+        "confidence_pct": 57.5,
+        "date": "2026-08-10",
+        "drawdown_pct": 8.405,
+        "factor_score": null,
+        "fill": 133.03175,
+        "limit_price": 133.07074724999998,
+        "notional_usd": 89929.46,
+        "position_id": "C001",
+        "qty": 676,
+        "reference_high": 144.92,
+        "side": "buy",
+        "signal_close": 132.7389,
+        "target_deployment_pct": 90.0,
+        "time": "2026-08-10T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-08-10",
+        "fill": 134.3620675,
+        "position_id": "C001",
+        "qty": 135,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-08-10T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-08-13",
+        "fill": 143.75,
+        "position_id": "C001",
+        "qty": 541,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-08-13T13:30:00.000000Z"
+      },
+      {
+        "confidence_pct": 53.4,
+        "date": "2026-08-14",
+        "drawdown_pct": 7.487,
+        "factor_score": null,
+        "fill": 138.73848125,
+        "limit_price": 138.746,
+        "notional_usd": 95313.34,
+        "position_id": "C002",
+        "qty": 687,
+        "reference_high": 149.6,
+        "side": "buy",
+        "signal_close": 138.4,
+        "target_deployment_pct": 90.0,
+        "time": "2026-08-14T13:45:00.000000Z"
+      },
+      {
+        "date": "2026-08-17",
+        "fill": 140.1258660625,
+        "position_id": "C002",
+        "qty": 137,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-08-17T13:30:00.000000Z"
+      },
+      {
+        "date": "2026-08-17",
+        "fill": 145.6754053125,
+        "position_id": "C002",
+        "qty": 550,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-08-17T13:40:00.000000Z"
+      },
+      {
+        "confidence_pct": 53.1,
+        "date": "2026-08-19",
+        "drawdown_pct": 7.403,
+        "factor_score": null,
+        "fill": 139.0517625,
+        "limit_price": 139.056775,
+        "notional_usd": 98865.8,
+        "position_id": "C003",
+        "qty": 711,
+        "reference_high": 149.8,
+        "side": "buy",
+        "signal_close": 138.71,
+        "target_deployment_pct": 90.0,
+        "time": "2026-08-19T13:55:00.000000Z"
+      },
+      {
+        "date": "2026-08-19",
+        "fill": 140.64,
+        "position_id": "C003",
+        "qty": 142,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-08-19T16:15:00.000000Z"
+      },
+      {
+        "confidence_pct": 73.1,
+        "date": "2026-08-21",
+        "drawdown_pct": 11.896,
+        "factor_score": null,
+        "fill": 132.30995,
+        "limit_price": 132.30995,
+        "notional_usd": 19846.49,
+        "position_id": "C003",
+        "qty": 150,
+        "reference_high": 149.8,
+        "side": "buy",
+        "signal_close": 131.98,
+        "target_deployment_pct": 90.0,
+        "time": "2026-08-21T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-09-03",
+        "fill": 144.5275279980876,
+        "position_id": "C003",
+        "qty": 719,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-09-03T13:35:00.000000Z"
+      },
+      {
+        "confidence_pct": 50.7,
+        "date": "2026-09-15",
+        "drawdown_pct": 6.884,
+        "factor_score": null,
+        "fill": 144.69082500000002,
+        "limit_price": 144.69082500000002,
+        "notional_usd": 99981.36,
+        "position_id": "C004",
+        "qty": 691,
+        "reference_high": 155.0,
+        "side": "buy",
+        "signal_close": 144.33,
+        "target_deployment_pct": 90.0,
+        "time": "2026-09-15T16:05:00.000000Z"
+      },
+      {
+        "date": "2026-09-16",
+        "fill": 146.13773325000003,
+        "position_id": "C004",
+        "qty": 138,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-09-16T13:30:00.000000Z"
+      },
+      {
+        "date": "2026-09-17",
+        "fill": 153.8,
+        "position_id": "C004",
+        "qty": 553,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-09-17T13:30:00.000000Z"
+      },
+      {
+        "confidence_pct": 52.9,
+        "date": "2026-09-24",
+        "drawdown_pct": 7.355,
+        "factor_score": null,
+        "fill": 146.86624999999998,
+        "limit_price": 146.86624999999998,
+        "notional_usd": 99869.05,
+        "position_id": "C005",
+        "qty": 680,
+        "reference_high": 158.13,
+        "side": "buy",
+        "signal_close": 146.5,
+        "target_deployment_pct": 90.0,
+        "time": "2026-09-24T13:50:00.000000Z"
+      },
+      {
+        "date": "2026-09-24",
+        "fill": 148.33491249999997,
+        "position_id": "C005",
+        "qty": 136,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-09-24T15:50:00.000000Z"
+      },
+      {
+        "date": "2026-10-02",
+        "fill": 154.20956249999998,
+        "position_id": "C005",
+        "qty": 544,
+        "reason": "opening_spike_5pct",
+        "side": "sell",
+        "time": "2026-10-02T13:45:00.000000Z"
+      },
+      {
+        "confidence_pct": 50.2,
+        "date": "2026-10-08",
+        "drawdown_pct": 6.762,
+        "factor_score": null,
+        "fill": 164.901225,
+        "limit_price": 164.901225,
+        "notional_usd": 99930.14,
+        "position_id": "C006",
+        "qty": 606,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 164.49,
+        "target_deployment_pct": 90.0,
+        "time": "2026-10-08T14:55:00.000000Z"
+      },
+      {
+        "confidence_pct": 57.5,
+        "date": "2026-10-12",
+        "drawdown_pct": 8.403,
+        "factor_score": null,
+        "fill": 161.9989875,
+        "limit_price": 161.9989875,
+        "notional_usd": 12149.92,
+        "position_id": "C006",
+        "qty": 75,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 161.595,
+        "target_deployment_pct": 90.0,
+        "time": "2026-10-12T13:35:00.000000Z"
+      },
+      {
+        "date": "2026-10-12",
+        "fill": 166.22741127257711,
+        "position_id": "C006",
+        "qty": 136,
+        "reason": "sideways_trim_1pct",
+        "side": "sell",
+        "time": "2026-10-12T13:55:00.000000Z"
+      },
+      {
+        "confidence_pct": 79.7,
+        "date": "2026-10-14",
+        "drawdown_pct": 13.371,
+        "factor_score": null,
+        "fill": 153.192025,
+        "limit_price": 153.212075,
+        "notional_usd": 22366.04,
+        "position_id": "C006",
+        "qty": 146,
+        "reference_high": 176.4199,
+        "side": "buy",
+        "signal_close": 152.83,
+        "target_deployment_pct": 90.0,
+        "time": "2026-10-14T13:35:00.000000Z"
+      }
+    ],
+    "realized_pnl_usd": 24812.81,
+    "sessions": 117,
+    "starting_equity_usd": 100000.0,
+    "strategy_id": "smart_pullback_candidate_v2"
+  },
+  "simulation": "historical_limit_order_replay_no_broker_calls"
+}

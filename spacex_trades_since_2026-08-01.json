@@ -1,0 +1,1868 @@
+{
+  "source": {
+    "repository": "openinstruments-xyz/handelsrepublik",
+    "endpoint": "GET /web-trading-gateway/api/customer/v1/orders",
+    "instrumentId": "US84615Q1031",
+    "from": "2026-08-01T00:00:00.000Z",
+    "through": "2026-12-01T10:50:35.270Z",
+    "timeZone": "UTC"
+  },
+  "counts": {
+    "totalOrders": 100,
+    "filledOrders": 88,
+    "canceledOrders": 4,
+    "expiredOrders": 8,
+    "otherUnfilledOrders": 0,
+    "tradeExecutions": 88
+  },
+  "trades": [
+    {
+      "orderId": "d4d281ab-3789-4841-9982-a7285d02da79",
+      "tradeId": "77d8650a-a855-46f3-8d82-b6749e7aeec9",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-05T06:33:21.846Z",
+      "executedAt": "2026-08-05T06:33:21.878Z",
+      "quantity": 100,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 100.68
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "9ad73225-7968-4612-9a51-864440fd9f0c",
+      "tradeId": "9db55e23-898b-4873-a59c-f2c74b72e83c",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-05T06:34:47.486Z",
+      "executedAt": "2026-08-05T06:34:47.519Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 100.714948
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "6a6abf94-0633-4e9e-a208-9d19c7c8e51e",
+      "tradeId": "01cc1043-262a-4f12-ab86-cb99c75d9aff",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-05T08:55:28.006Z",
+      "executedAt": "2026-08-05T08:55:28.035Z",
+      "quantity": 25,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 98.5
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "83152e97-33c2-4ebe-9768-f65ccfc36326",
+      "tradeId": "1f70a095-1dd7-4547-99d2-c7fa614ea2fd",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-07T16:57:59.276Z",
+      "executedAt": "2026-08-07T16:57:59.307Z",
+      "quantity": 378.437592,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 111.474745
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "ad1e389a-7cd4-414a-9f32-f3074a2b8e8b",
+      "tradeId": "f8873c20-2020-4d0c-aed0-ef430e2ad1d1",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-10T06:22:54.391Z",
+      "executedAt": "2026-08-10T06:22:54.430Z",
+      "quantity": 8.541168,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 117.08
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "410e1e41-5674-42a1-8efe-c756da10ec43",
+      "tradeId": "968ea1e8-2c53-426f-af0e-f8235c6aa30b",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-10T13:20:58.702Z",
+      "executedAt": "2026-08-10T13:20:58.741Z",
+      "quantity": 100,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 117.4
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "0c214d13-1271-4593-9677-3a561a3b02e3",
+      "tradeId": "850d275a-8e69-44e6-9a54-d9722db02bf2",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-10T15:21:31.503Z",
+      "executedAt": "2026-08-10T15:21:31.545Z",
+      "quantity": 100,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 114.18
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "7fa19b97-b2b2-48e4-a07f-60b5b725fe1f",
+      "tradeId": "61024c19-f4ff-4ea4-b920-b6f88928ec9d",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-11T08:31:40.575Z",
+      "executedAt": "2026-08-11T08:31:40.616Z",
+      "quantity": 208,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 118.348173
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "76dd33af-4fb2-4786-a8e8-49c988a6e0ee",
+      "tradeId": "2c147438-9c1b-4494-8447-34d0e51ee4d0",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-11T14:47:07.558Z",
+      "executedAt": "2026-08-11T14:47:07.603Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 116.4143
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "7a537bcf-5e02-4058-933e-9a6d3c42638d",
+      "tradeId": "b11cb7ac-40b3-4b66-b463-1541bc4a63b2",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-12T13:37:03.073Z",
+      "executedAt": "2026-08-12T13:37:03.120Z",
+      "quantity": 200.541168,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 117.966973
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "594fe2d9-302e-44c1-8c3f-0dafda8e920d",
+      "tradeId": "de085310-b155-4fb9-a27f-7ba990c65a40",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-13T15:04:48.983Z",
+      "executedAt": "2026-08-13T15:04:49.023Z",
+      "quantity": 90,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.062
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "b7618590-ffe2-4d6e-87fa-76d33be02ddf",
+      "tradeId": "8d501e80-cb1a-4861-8574-1e3eb9b8e55c",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-14T14:38:59.597Z",
+      "executedAt": "2026-08-14T14:38:59.633Z",
+      "quantity": 42.567682,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 117.46
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "0590d88b-079f-4e56-8272-604b11a26b38",
+      "tradeId": "5791361b-08c6-4ab9-a35c-a607aedd8fbd",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-17T13:54:03.868Z",
+      "executedAt": "2026-08-17T13:54:04.182Z",
+      "quantity": 132.567682,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 126.684033
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "2676f6b0-395a-40c6-b16d-01482a566aed",
+      "tradeId": "cb1a177d-8956-47b2-966e-74b60a381b8e",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-08-17T19:02:07.202Z",
+      "executedAt": "2026-08-18T12:17:34.231Z",
+      "quantity": 301,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.807973
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "029a5151-ca3d-455e-8b07-e0a22a5444da",
+      "tradeId": "218c14bb-2a6d-4b94-90b6-58f56f586e06",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-18T12:19:43.961Z",
+      "executedAt": "2026-08-18T12:19:44.001Z",
+      "quantity": 4.067686,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.9
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "a4964cdc-8117-4edb-9895-7cd4938d5465",
+      "tradeId": "14ac6c9c-ba06-4fa4-8270-34e847026ee2",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-18T12:47:49.659Z",
+      "executedAt": "2026-08-18T12:47:49.699Z",
+      "quantity": 19,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.76
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "e6c5c544-efe8-4982-9770-2648ff1285b5",
+      "tradeId": "d55f08d8-fc7a-4120-a790-d2b62d07cc5f",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-18T13:24:55.726Z",
+      "executedAt": "2026-08-18T13:24:55.767Z",
+      "quantity": 41,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.7
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "c775ea1c-b14f-49d0-bca4-30d88791bf63",
+      "tradeId": "d08bbeaa-2d6b-4171-899d-a0ab66460f48",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-18T16:23:10.936Z",
+      "executedAt": "2026-08-18T16:23:10.973Z",
+      "quantity": 365.067686,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 125.224543
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "48e72322-a963-40e6-b4aa-1053b38ff332",
+      "tradeId": "3629561b-78cf-4744-836e-2c2336d33bfc",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-18T19:13:13.867Z",
+      "executedAt": "2026-08-18T19:13:13.905Z",
+      "quantity": 360,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 123.276278
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "0bc754a3-871a-49d1-a85d-0e5ee03f35ee",
+      "tradeId": "5d4f4633-e982-4a42-8e70-2d5af607922c",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-18T19:16:13.368Z",
+      "executedAt": "2026-08-18T19:16:13.404Z",
+      "quantity": 10,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.92
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "6e54bcbc-db0a-40a1-95eb-8d59d458a3ee",
+      "tradeId": "67d9fe8d-839d-4534-a559-b3dbbafe51db",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-20T08:32:07.919Z",
+      "executedAt": "2026-08-20T08:32:07.962Z",
+      "quantity": 128,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 118.243809
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "813b697a-833d-4145-8188-42163cda973b",
+      "tradeId": "277c8461-bcd8-4690-acd0-d07fe3dc9519",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-28T14:23:03.523Z",
+      "executedAt": "2026-08-28T14:23:03.561Z",
+      "quantity": 498,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 123.159799
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "b4fce0eb-ce22-4656-99e8-be9a5aa7fe81",
+      "tradeId": "6cf74aaa-0cb6-44fa-b5e6-b8c11c14bfdb",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-28T14:23:50.748Z",
+      "executedAt": "2026-08-28T14:23:50.819Z",
+      "quantity": 499.528301,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.98935
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "3bae93c0-bd8e-4570-8ee5-bffd1f61859c",
+      "tradeId": "58dfce52-0a03-4fb2-aab1-5af3f4ed12bd",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-31T13:38:05.817Z",
+      "executedAt": "2026-08-31T13:38:05.857Z",
+      "quantity": 0.528301,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.96
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "b0deb744-041b-471c-991a-e39da4422fd6",
+      "tradeId": "41272259-398d-4cff-bdf1-3af7f96bef71",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-08-31T13:39:16.695Z",
+      "executedAt": "2026-08-31T13:39:16.734Z",
+      "quantity": 499,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.746453
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "1d90152a-660c-4c0e-a909-01f4165a8741",
+      "tradeId": "a734fa1e-1be9-472b-bbb9-d25224ed5ff4",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-01T20:41:49.175Z",
+      "executedAt": "2026-09-01T20:41:49.216Z",
+      "quantity": 81.526169,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.653273
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "8a895a7c-9ecf-4f8a-9ea5-5c954deab1e1",
+      "tradeId": "9bfa60b2-e4e6-47fd-8ad4-54d2d13f964f",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-02T11:00:03.933Z",
+      "executedAt": "2026-09-02T11:00:03.997Z",
+      "quantity": 81.7929,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.26
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "b1deb172-32bc-4ee7-a8c5-58456d8872c8",
+      "tradeId": "6c7da5e0-5ac0-4135-8cd5-1ad818875202",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-02T11:04:17.451Z",
+      "executedAt": "2026-09-02T11:04:17.494Z",
+      "quantity": 81.926921,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 122.06
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "22ecb426-e1a5-4461-934c-8007ee26d3a7",
+      "tradeId": "b13f0fa8-fa2e-4ee4-bd93-3dd1fb57cba6",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-02T13:33:23.887Z",
+      "executedAt": "2026-09-02T13:33:23.931Z",
+      "quantity": 257.901234,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 121.512633
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "2e195a51-1fd2-418b-8d9b-18b1b1cb5e98",
+      "tradeId": "7c725281-dc1a-4b68-813b-10589737bd51",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-03T14:03:17.630Z",
+      "executedAt": "2026-09-03T14:03:17.670Z",
+      "quantity": 503.147224,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 126.698915
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "373cb0a4-1ae3-41ac-8a30-5ceba2ef9919",
+      "tradeId": "1ae307ba-0ae8-4de3-931c-6b4701f652c8",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-14T08:03:45.227Z",
+      "executedAt": "2026-09-14T08:03:45.272Z",
+      "quantity": 31.274433,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 127.9
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "e00a6440-d682-44dd-bd52-46c0ac391985",
+      "tradeId": "b6713306-0057-40bd-980d-eb860ec90488",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-14T11:58:12.832Z",
+      "executedAt": "2026-09-14T11:58:12.873Z",
+      "quantity": 31.323414,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 127.74
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "44bc5612-e4d6-42a8-aacb-5c24c552d15b",
+      "tradeId": "511817ce-0a57-44aa-a719-48d3187e54a2",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-14T15:26:24.242Z",
+      "executedAt": "2026-09-14T15:26:24.281Z",
+      "quantity": 62.597847,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 130
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "9ff9fc5c-6c4a-4a8f-b846-11c44b8635aa",
+      "tradeId": "33f930d6-8d98-4d31-b452-9b443b147fae",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-15T07:15:46.545Z",
+      "executedAt": "2026-09-15T07:15:46.590Z",
+      "quantity": 77.712154,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 128.68
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "b1081532-93c4-4862-89e5-0a405306ba3d",
+      "tradeId": "a323bec2-07bf-450e-a2e4-598ea8a53021",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-15T13:44:09.216Z",
+      "executedAt": "2026-09-15T13:44:09.257Z",
+      "quantity": 419.474181,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 127.0559
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "3bdaa873-df1b-4d96-ae86-a22165bdd6e7",
+      "tradeId": "ebc73aa6-44d4-40af-ae4e-133774da7926",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-16T13:51:31.570Z",
+      "executedAt": "2026-09-16T13:51:31.623Z",
+      "quantity": 497.186335,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 130.178102
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "d9f0ec95-3277-4aef-8540-40915a53af09",
+      "tradeId": "e2f73b81-6100-433f-bbd0-9fbf590effae",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T11:08:16.506Z",
+      "executedAt": "2026-09-21T11:08:16.551Z",
+      "quantity": 223.914017,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 133.979367
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "f681ec1b-f539-45c9-8787-0334b6747af1",
+      "tradeId": "d29a94e3-0e1b-4a40-9ccb-cc5e3243284b",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T12:43:01.281Z",
+      "executedAt": "2026-09-21T12:43:01.320Z",
+      "quantity": 112.325894,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 133.562551
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "65305eb4-d5db-4660-814c-0042be01a185",
+      "tradeId": "d56d5207-bce7-4d06-a258-79ac4473bc3e",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T13:01:15.516Z",
+      "executedAt": "2026-09-21T13:01:15.555Z",
+      "quantity": 74.940047,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 133.46
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "fc08ada7-ba25-40d4-8814-2050478927fe",
+      "tradeId": "fa25c294-0951-42e8-b553-a05180563da7",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T14:33:01.626Z",
+      "executedAt": "2026-09-21T14:33:01.668Z",
+      "quantity": 411.179958,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 137.46
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "5533f702-b975-4aba-8044-ff6a832cc13e",
+      "tradeId": "e6869109-7b63-4eda-9452-e1f9f1973db0",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T16:31:41.092Z",
+      "executedAt": "2026-09-21T16:31:41.129Z",
+      "quantity": 148.192056,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 134.980727
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "e6cb9091-6fd9-4dff-a6ce-267f4ac0bde2",
+      "tradeId": "90e1793d-b3c7-4e2c-a0a3-0e27dd476ca6",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T16:49:38.026Z",
+      "executedAt": "2026-09-21T16:49:38.064Z",
+      "quantity": 148.676776,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 134.574085
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "66da4370-9faf-4a16-93a6-b63f1d4536d1",
+      "tradeId": "cc981b7e-2b0b-429a-8f5c-3851b2182bcd",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T17:35:13.154Z",
+      "executedAt": "2026-09-21T17:35:13.195Z",
+      "quantity": 37.180249,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 134.46
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "25040074-e03c-495c-9b0c-c86f3a83ed42",
+      "tradeId": "1826273d-a453-4c3d-bec9-3c41f73ec802",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T17:49:31.179Z",
+      "executedAt": "2026-09-21T17:49:31.221Z",
+      "quantity": 37.291169,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 134.04
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "6a92380a-1f5b-4aff-8261-e387ec44d482",
+      "tradeId": "b496e1df-5137-4bc0-a38c-d2928d461368",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-21T18:10:30.951Z",
+      "executedAt": "2026-09-21T18:10:30.990Z",
+      "quantity": 37.402752,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 133.7
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "673e0267-339f-4475-aeb4-4a2f4764683f",
+      "tradeId": "c582485e-f962-46fb-bc0d-8b997c91910a",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-22T13:35:43.267Z",
+      "executedAt": "2026-09-22T13:35:43.310Z",
+      "quantity": 95.425628,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 132.04
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "39b326b5-4ff0-4282-afa7-61b4876c9a3f",
+      "tradeId": "ae48ff29-9386-465d-b82d-2a2ea98eee90",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-09-22T15:32:43.315Z",
+      "executedAt": "2026-09-22T19:55:11.994Z",
+      "quantity": 504,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 135.010317
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "b631db86-b1d0-42f6-ac0c-5f0b04400225",
+      "tradeId": "234fc21e-c869-4c05-8448-0a3ce5471eb0",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-23T05:34:34.399Z",
+      "executedAt": "2026-09-23T05:34:34.438Z",
+      "quantity": 0.16863,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 135
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "fd7e1236-ed78-449e-bdd1-36239713e77a",
+      "tradeId": "a0354a0e-77ce-4c44-ac2c-3c23fa540c5a",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-09-23T11:03:19.115Z",
+      "executedAt": "2026-09-23T11:03:19.157Z",
+      "quantity": 37.037037,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 135
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "ebeeec33-81e3-4aad-924b-d37db305a393",
+      "tradeId": "5a9b5f92-e9a9-4783-b943-be4e7757b1b4",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-10-01T14:22:55.596Z",
+      "executedAt": "2026-10-01T14:29:16.359Z",
+      "quantity": 37,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 135.1
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "7750bf3f-96da-4e48-a157-f27b8b47ef0f",
+      "tradeId": "4e516e3f-80b3-4441-bf5e-defa8f38f20b",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-10-06T08:32:21.876Z",
+      "executedAt": "2026-10-06T08:32:21.914Z",
+      "quantity": 0.037037,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 153.58
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "e1c506b9-d4b3-48d9-b1a8-9b58ca613c59",
+      "tradeId": "e4aea3be-64be-4f41-b51c-92572169511c",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-10-19T09:30:13.003Z",
+      "executedAt": "2026-10-19T09:30:13.048Z",
+      "quantity": 6.459948,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 131.56
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "27c2a35f-a4a5-4585-b0f4-6b28cec43b13",
+      "tradeId": "8e7c51b2-ea31-4c27-ba1a-fba945694a8c",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-10-21T10:42:55.593Z",
+      "executedAt": "2026-10-21T10:42:55.628Z",
+      "quantity": 6.459948,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 142.56
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "484b182b-2d5a-4399-bd41-786606c44305",
+      "tradeId": "1fe75df9-ed76-40c4-a283-f0d0177a2212",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-10-22T14:30:41.386Z",
+      "executedAt": "2026-10-22T14:30:41.425Z",
+      "quantity": 6.814814,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 135.02
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "245019dc-8d34-4388-bb88-b410755818b8",
+      "tradeId": "eb7e9853-05ee-4cf3-aa58-2ccdc7126d47",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-10-30T08:03:06.014Z",
+      "executedAt": "2026-10-30T08:03:23.873Z",
+      "quantity": 260,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 124.931154
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "5ec182bb-6e66-4c38-9d25-db489bbb2394",
+      "tradeId": "709cbfdf-e7ec-4a0d-b433-35db2dbb0d1e",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-10-30T08:04:30.264Z",
+      "executedAt": "2026-10-30T08:04:30.303Z",
+      "quantity": 250,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 124.889557
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "da51da6a-c625-4b7c-ac46-da7f790efd2b",
+      "tradeId": "d7e4bc25-4d77-4fc0-8749-69292f937dec",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-10-30T18:47:56.389Z",
+      "executedAt": "2026-10-30T18:47:56.429Z",
+      "quantity": 2.886836,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 121.24
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "01caafcb-ca8e-44cc-84ea-7ebd6f161937",
+      "tradeId": "6b56ccc5-5d9e-4303-8f74-61613ed6413f",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-04T14:35:10.830Z",
+      "executedAt": "2026-11-04T20:10:52.408Z",
+      "quantity": 46,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 119
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "85a9ee3e-a124-47ce-91f5-f89688a9b7aa",
+      "tradeId": "d949fb8b-2439-4b64-bcf1-ab978e1c606a",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-05T12:30:16.078Z",
+      "executedAt": "2026-11-05T12:30:59.052Z",
+      "quantity": 45,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 118.5
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "df497b89-0d1e-4375-b82d-8b5a60d7f769",
+      "tradeId": "024971a4-fd51-46b6-af31-afd920716bcc",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "MARKET",
+      "orderCreatedAt": "2026-11-09T20:09:53.898Z",
+      "executedAt": "2026-11-09T20:09:53.931Z",
+      "quantity": 610.70165,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 125.98185
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "5409035d-f4d8-4251-9bdf-2060b8ec1baa",
+      "tradeId": "fc6e54d7-4fc8-4bf7-9e5f-370d9d213f3c",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-10T13:51:59.804Z",
+      "executedAt": "2026-11-10T13:51:59.838Z",
+      "quantity": 300,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 123.3
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "695b0b9d-73c3-492c-a3e8-ec409ac62f80",
+      "tradeId": "6794c5b9-c52e-4c00-b326-e4e39c375a99",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-10T15:13:05.767Z",
+      "executedAt": "2026-11-10T15:13:05.797Z",
+      "quantity": 300,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 129.323333
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "d4e49a44-3f4e-4f1c-8654-161a893cc1a5",
+      "tradeId": "2a956d49-ffa8-431a-8248-4b550c7305c4",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-11T14:46:37.718Z",
+      "executedAt": "2026-11-11T14:46:37.757Z",
+      "quantity": 500,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 126.19524
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "eac7c297-0fdc-4015-b57b-05a095b503b6",
+      "tradeId": "ff0eca5a-2370-4711-b99c-127f58e4dc56",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-11T15:01:46.279Z",
+      "executedAt": "2026-11-11T15:51:29.173Z",
+      "quantity": 500,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 130.00004
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "fd4cfaa0-0365-4bc7-aede-0aa8aa7fa204",
+      "tradeId": "dd493387-10e2-486f-a598-77ad6af8cbe0",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-12T06:02:53.215Z",
+      "executedAt": "2026-11-12T06:30:02.737Z",
+      "quantity": 300,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 125.6468
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "36cda715-91db-45b5-8321-2cc639a44ae7",
+      "tradeId": "971487e5-4bf8-4852-9613-d4dffeed9e74",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-12T06:30:52.667Z",
+      "executedAt": "2026-11-12T09:03:43.229Z",
+      "quantity": 300,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 124.987133
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "6e06a614-b2f6-4098-88ff-ca782b8267f3",
+      "tradeId": "14d92eae-4194-48b7-8af2-b48b7ffcb603",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-12T14:08:16.097Z",
+      "executedAt": "2026-11-12T14:08:38.450Z",
+      "quantity": 44,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 124.5
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "dfbc9cca-1826-4725-ac59-79684999733b",
+      "tradeId": "b2e368a8-04fc-47f6-94f4-ed9aa1b3b418",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-12T10:29:11.697Z",
+      "executedAt": "2026-11-12T14:34:01.978Z",
+      "quantity": 600,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 130.038236
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "2720f2ec-5f07-429c-acaa-07cce4e3b07c",
+      "tradeId": "30215907-d7e8-4a4a-bcbf-312edd082f49",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-12T14:36:10.910Z",
+      "executedAt": "2026-11-12T14:36:10.949Z",
+      "quantity": 44,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 131.76
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "a4e54e18-97d6-40e5-859f-42196f1a996a",
+      "tradeId": "44cda0d4-a01b-4104-9d9d-a3c22345bb90",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-13T07:24:37.583Z",
+      "executedAt": "2026-11-13T07:24:37.686Z",
+      "quantity": 100,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 127.524
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "a01e8bdb-04f7-42a7-8f63-d47b68a58437",
+      "tradeId": "478e8569-96bb-4f4e-874f-a052ebc8486a",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-13T05:51:51.940Z",
+      "executedAt": "2026-11-13T08:23:53.045Z",
+      "quantity": 100,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 126.9844
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "705fa8a3-ce87-4f81-9cad-8877226f8d95",
+      "tradeId": "991adff6-5a54-45f6-8a6e-ece2d3b4efce",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-13T08:44:13.634Z",
+      "executedAt": "2026-11-13T10:36:02.846Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 126.498
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "b73e4fc8-f2ec-462b-818e-423fec2aa7e1",
+      "tradeId": "e22d8dae-e79f-44da-bd06-96294f5a36db",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-13T10:37:31.060Z",
+      "executedAt": "2026-11-13T14:49:59.385Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 125.97967
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "3b3120bb-1d73-49c7-8853-f23f5af3d3c8",
+      "tradeId": "6ca640fd-4984-4442-8f38-ec869c4f9441",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-13T15:10:48.983Z",
+      "executedAt": "2026-11-13T15:11:13.353Z",
+      "quantity": 63,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 124.98
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "a3658db3-7fdc-45ff-9afc-3af05f46ad0d",
+      "tradeId": "9e587a38-cbe1-480c-8fe6-c7dbd50af2f2",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-17T14:36:53.238Z",
+      "executedAt": "2026-11-17T14:37:25.834Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 128.0077
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "0360536f-51f0-4fc0-b3f4-94308fd805e0",
+      "tradeId": "f191957d-422a-4d58-8e63-fcec86cd6dd4",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-17T14:38:03.005Z",
+      "executedAt": "2026-11-17T15:04:53.696Z",
+      "quantity": 100,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 129
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "fb2c22a8-114a-42c9-8f48-e8993c1e59b2",
+      "tradeId": "2d328c7d-2187-48f5-8997-3f8b618f7d45",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-17T15:27:12.768Z",
+      "executedAt": "2026-11-17T15:47:07.633Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 125.9936
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "79dafaa0-2f44-45f1-a42c-75a26fe5d287",
+      "tradeId": "fa6379d8-97c4-46b3-a4c5-1fa9cfdc98fe",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-17T16:20:25.020Z",
+      "executedAt": "2026-11-17T16:29:07.019Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 128.22
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "c64dbd87-eb0c-441d-9665-fb7039b11640",
+      "tradeId": "7cba07cc-6181-492e-aa14-8de7baf3acac",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-17T18:32:59.217Z",
+      "executedAt": "2026-11-17T20:31:29.912Z",
+      "quantity": 113,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 128.554513
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "9f0245df-833e-48a0-868b-ee5642fcc19f",
+      "tradeId": "30779019-1257-4be4-900c-e142fdf48dcd",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-17T15:26:35.947Z",
+      "executedAt": "2026-11-17T21:29:37.077Z",
+      "quantity": 250,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 129.628
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "c19f33ae-60b1-4436-8468-0287c27cdbd5",
+      "tradeId": "967b5c94-6c72-44fe-acb8-dd62ad85babb",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-18T08:08:19.931Z",
+      "executedAt": "2026-11-18T08:13:44.354Z",
+      "quantity": 50,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 130
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "a8c61665-326e-4c10-b10e-719ce0c326b7",
+      "tradeId": "4bd3f96a-bf74-4829-8921-9144e98feb91",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-18T14:49:56.878Z",
+      "executedAt": "2026-11-18T14:50:26.526Z",
+      "quantity": 100,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 129
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "a591debc-a793-491d-80be-4fa339088ca1",
+      "tradeId": "df5c3642-dbee-4263-99b4-b56fa575af5c",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "SELL",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-18T15:01:47.889Z",
+      "executedAt": "2026-11-18T15:01:48.473Z",
+      "quantity": 150,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 131.060533
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "fcec44b2-70fb-4a88-8bf8-0645cf149fc2",
+      "tradeId": "fbd493ae-d3ec-4df5-923b-882230684f41",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-19T13:38:57.194Z",
+      "executedAt": "2026-11-19T13:43:02.314Z",
+      "quantity": 50,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 132
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "05ff28cf-61a1-4631-ac08-528a916606ee",
+      "tradeId": "abad3a2c-d011-45a6-9ebc-c32faea31de3",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-19T15:03:13.766Z",
+      "executedAt": "2026-11-19T15:03:26.194Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 131.5
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "17f8298b-2c6e-4dfa-955c-7260f59cadd1",
+      "tradeId": "9175780c-ec4e-4efc-9358-5a6a939d9fb6",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-19T04:42:13.584Z",
+      "executedAt": "2026-11-19T15:23:09.034Z",
+      "quantity": 200,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 130
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "f6b9aefb-e31d-4f73-9cf4-cfba9cbe24b2",
+      "tradeId": "6a1330cf-5203-48fd-86ac-4236a0334a1e",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-19T15:24:59.426Z",
+      "executedAt": "2026-11-19T15:25:39.598Z",
+      "quantity": 123,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 129.5
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    },
+    {
+      "orderId": "d037ab93-922f-44a9-899b-703d2244754b",
+      "tradeId": "38b6b677-a923-4eff-8906-9d21d6992374",
+      "instrumentId": "US84615Q1031",
+      "exchangeId": "TIB",
+      "side": "BUY",
+      "orderType": "LIMIT",
+      "orderCreatedAt": "2026-11-20T15:04:45.612Z",
+      "executedAt": "2026-11-20T15:04:45.641Z",
+      "quantity": 8,
+      "executionPrice": {
+        "currency": "EUR",
+        "value": 120.88
+      },
+      "executionFees": {
+        "currency": "EUR",
+        "value": 1
+      },
+      "grossProfit": null,
+      "netProfit": null
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "metadata": {
+    "created_at_utc": "2026-12-01T12:40:37.459Z",
+    "instrument": "SPCX",
+    "instrument_id": "US84615Q1031",
+    "data_source": "Authenticated Trade Republic historical TIB candles and read-only live TIB quote",
+    "status": "scenario_guidance_not_a_forecast_or_order_instruction",
+    "long_term_regime_prior": {
+      "assumption": "User-supplied positive long-term drift over the next years",
+      "role": "Guidance prior: short-term corrections may be evaluated as buy opportunities even when the recent 20-session return is negative.",
+      "empirically_verified": false
+    },
+    "current_position_used": false,
+    "quote_data_is_live_point_in_time": true
+  },
+  "current_tib_quote": {
+    "time_utc": "2026-12-01T12:40:37.459Z",
+    "time_local": "2026-12-01T13:40:37.459+01:00",
+    "venue": "TIB",
+    "currency": "EUR",
+    "last": 128.56,
+    "bid": 128.56,
+    "bid_size": 596,
+    "ask": 128.66,
+    "ask_size": 450
+  },
+  "reference_anchor": {
+    "method": "Highest high among the 20 most recent completed TIB daily candles",
+    "window_start_utc": "2026-11-03T00:00:00.000Z",
+    "window_end_utc": "2026-11-30T00:00:00.000Z",
+    "high_eur": 134.14,
+    "last_completed_daily_close_eur": 125.26,
+    "last_price_discount_from_anchor_pct": -4.16,
+    "ask_discount_from_anchor_pct": -4.09
+  },
+  "historical_actual_buy_drawdowns": {
+    "sample_size": 60,
+    "definition": "Actual buy fill price divided by highest high in the 20 completed TIB sessions before that fill, minus one.",
+    "quantiles": {
+      "q10": -20.46,
+      "q25": -14.87,
+      "q50": -7.16,
+      "q75": -5.22,
+      "q90": -2.08
+    },
+    "central_q25_to_q75_buy_zone_eur": {
+      "lower_eur": 114.19,
+      "upper_eur": 127.13,
+      "median_reference_eur": 124.54,
+      "broad_q10_q90_eur": [
+        106.7,
+        131.35
+      ]
+    },
+    "current_quote_vs_zone": "Last and ask are above the upper edge of the central Q25\u2013Q75 historical entry zone; they remain within the broad Q10\u2013Q90 band."
+  },
+  "scenario_buy_zone": {
+    "lower_eur": 114.19,
+    "upper_eur": 127.13,
+    "median_reference_eur": 124.54,
+    "interpretation": "Reference pullback zone if the user-supplied long-term bullish prior is used; calibrated from actual past buy locations relative to each past 20-session high, then anchored to the latest 20-session high."
+  },
+  "gross_profit_exit_targets": [
+    {
+      "gross_gain_pct": 1,
+      "sell_price_range_eur": [
+        115.33,
+        128.4
+      ],
+      "sell_if_entry_at_zone_lower_eur": 115.33,
+      "sell_if_entry_at_zone_upper_eur": 128.4
+    },
+    {
+      "gross_gain_pct": 2,
+      "sell_price_range_eur": [
+        116.47,
+        129.67
+      ],
+      "sell_if_entry_at_zone_lower_eur": 116.47,
+      "sell_if_entry_at_zone_upper_eur": 129.67
+    },
+    {
+      "gross_gain_pct": 3,
+      "sell_price_range_eur": [
+        117.62,
+        130.94
+      ],
+      "sell_if_entry_at_zone_lower_eur": 117.62,
+      "sell_if_entry_at_zone_upper_eur": 130.94
+    },
+    {
+      "gross_gain_pct": 4,
+      "sell_price_range_eur": [
+        118.76,
+        132.22
+      ],
+      "sell_if_entry_at_zone_lower_eur": 118.76,
+      "sell_if_entry_at_zone_upper_eur": 132.22
+    },
+    {
+      "gross_gain_pct": 5,
+      "sell_price_range_eur": [
+        119.9,
+        133.49
+      ],
+      "sell_if_entry_at_zone_lower_eur": 119.9,
+      "sell_if_entry_at_zone_upper_eur": 133.49
+    }
+  ],
+  "historical_target_touch_context": {
+    "basis": "Each actual buy was independently assessed against later 10-minute candle highs; candle touch is not a confirmed fill.",
+    "one_pct_reached_by_2026_11_30": "56 of 60",
+    "five_pct_reached_by_2026_11_30": "53 of 60",
+    "within_14_sessions_among_entries_with_full_14_session_followup": {
+      "eligible_entries": 44,
+      "one_pct": 43,
+      "five_pct": 43
+    },
+    "median_worst_drawdown_before_five_pct_touch_pct": -3.8
+  },
+  "limitations": [
+    "Only about six months of public trading history are available; this does not estimate multi-year drift.",
+    "Buy-zone percentiles describe your actual chosen entries, not every possible correction.",
+    "Historical bid/ask snapshots are unavailable; historical exit touches use 10-minute candle highs.",
+    "Sell target prices are gross of fees and spread.",
+    "These are scenario levels, not certainty about future regime or prices."
+  ]
+}

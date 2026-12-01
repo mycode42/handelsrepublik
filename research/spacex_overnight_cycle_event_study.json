@@ -1,0 +1,99 @@
+{
+  "limitations": [
+    "TIB candles provide OHLC marks, not historical executable bid/ask depth or confirmed fills.",
+    "The one-minute archive only covers October 9 through November 30.",
+    "The 10-minute event windows overlap; counts are not independent strategy trades.",
+    "This is an event study, not a portfolio backtest; fees, spread, sizing, and failed target fills are not modeled."
+  ],
+  "method": {
+    "evening_entry": "close of the TIB candle ending 21:00 Europe/Berlin on the calendar day before the US session",
+    "event_windows": "two-success windows can overlap and are not independent trades",
+    "opening_exit_mark": "close of the TIB candle ending 09:50 America/New_York",
+    "successful_cycle_proxy": "TIB high reached the selected profit target within the first 20 minutes after the US open; a touch is not a confirmed fill",
+    "third_session_reentry_check": "existing Smart H20 pullback rule: 6.716% to 20.456% below the previous 20 completed US-session high, with close in lower half of running session range"
+  },
+  "period": "2026-06-12 through 2026-11-30",
+  "source": "Trade Republic TIB historical candles",
+  "study": "SPCX evening-to-US-open cycle event study",
+  "tib_10m": {
+    "after_two_successes_at_1pct": {
+      "event_windows": 25,
+      "third_session_0950_close_vs_skipped_evening_entry_pct": {
+        "at_or_below_minus_10_count": 1,
+        "median": -0.69,
+        "minimum": -10.38
+      },
+      "third_session_first_hour_low_vs_open_pct": {
+        "at_or_below_minus_10_count": 0,
+        "at_or_below_minus_5_count": 2,
+        "median": -1.9,
+        "minimum": -6.23
+      },
+      "third_session_first_hour_low_vs_skipped_evening_entry_pct": {
+        "at_or_below_minus_10_count": 2,
+        "at_or_below_minus_5_count": 3,
+        "median": -2.07,
+        "minimum": -13.06
+      }
+    },
+    "after_two_successes_at_2pct": {
+      "event_windows_with_20_prior_sessions": 8,
+      "existing_h20_entry_signal_count": 4,
+      "third_session_first_hour_low_vs_open_pct": {
+        "at_or_below_minus_10_count": 0,
+        "median": -1.99,
+        "minimum": -6.23
+      },
+      "third_session_first_hour_low_vs_skipped_evening_entry_pct": {
+        "at_or_below_minus_10_count": 1,
+        "median": -2.3,
+        "minimum": -10.07
+      }
+    },
+    "evening_entry_to_0950_close_return_pct": {
+      "mean": -0.35,
+      "median": -0.54,
+      "minimum": -10.38,
+      "p10": -3.8,
+      "positive_pct": 40.6
+    },
+    "evening_to_0950_pairs": 96,
+    "target_touch_within_first_20m": {
+      "1pct": 48,
+      "2pct": 30,
+      "3pct": 16
+    }
+  },
+  "tib_1m_oct_to_nov": {
+    "after_two_successes_at_1pct": {
+      "event_windows": 4,
+      "third_session_first_hour_low_vs_skipped_evening_entry_pct": {
+        "at_or_below_minus_10_count": 0,
+        "median": -3.55,
+        "minimum": -6.32
+      }
+    },
+    "after_two_successes_at_2pct": {
+      "event_windows": 3,
+      "third_session_first_hour_low_vs_skipped_evening_entry_pct": {
+        "at_or_below_minus_10_count": 0,
+        "existing_h20_entry_signal_count": 3,
+        "median": -2.81,
+        "minimum": -6.32
+      }
+    },
+    "evening_entry_to_0950_close_return_pct": {
+      "mean": -0.94,
+      "median": -1.34,
+      "minimum": -7.86,
+      "p10": -4.85,
+      "positive_pct": 35.7
+    },
+    "evening_to_0950_pairs": 28,
+    "target_touch_within_first_20m": {
+      "1pct": 12,
+      "2pct": 8,
+      "3pct": 4
+    }
+  }
+}
